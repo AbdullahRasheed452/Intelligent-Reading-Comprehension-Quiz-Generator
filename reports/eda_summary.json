@@ -1,0 +1,12 @@
+{
+  "num_rows": 87866,
+  "num_unique_ids": 25135,
+  "answer_distribution": {
+    "C": 23891,
+    "B": 22726,
+    "D": 22103,
+    "A": 19146
+  },
+  "article_len_mean": 274.98370245601257,
+  "question_len_mean": 10.008786106116132
+}
